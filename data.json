@@ -1,30 +1,30 @@
 {
-    "last_updated": "2026-12-12 06:39:00",
+    "last_updated": "2026-12-15 10:55:10",
     "overall_score": 72,
     "fear_greed": "Fear",
-    "vix": 23.25,
-    "iv_rank": 43.62,
+    "vix": 24.07,
+    "iv_rank": 47.28,
     "signals": {
         "buys": [
-            "None"
+            "NVDA",
+            "MSFT"
         ],
         "sells": [
-            "META",
-            "NFLX"
+            "None"
         ]
     },
     "sector_rs": {
-        "XLK": 0.964,
-        "XLC": 1.108,
-        "XLY": 1.027,
-        "XLP": 1.053,
-        "XLE": 0.982,
-        "XLF": 1.002,
-        "XLV": 1.026,
-        "XLI": 1.036,
-        "XLB": 1.023,
-        "XLRE": 1.054,
-        "XLU": 1.024
+        "XLK": 0.986,
+        "XLC": 1.081,
+        "XLY": 1.037,
+        "XLP": 1.02,
+        "XLE": 0.971,
+        "XLF": 0.979,
+        "XLV": 1.007,
+        "XLI": 1.038,
+        "XLB": 1.012,
+        "XLRE": 1.044,
+        "XLU": 1.014
     },
     "money_flow": {
         "to": [
