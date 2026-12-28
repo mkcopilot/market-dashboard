@@ -1,31 +1,30 @@
 {
-    "last_updated": "2026-12-25 19:23:56",
+    "last_updated": "2026-12-28 23:27:35",
     "overall_score": 72,
     "fear_greed": "Greed",
-    "vix": 14.82,
-    "iv_rank": 5.47,
+    "vix": 15.43,
+    "iv_rank": 5.67,
     "signals": {
         "buys": [
             "None"
         ],
         "sells": [
             "META",
-            "AMZN",
-            "NFLX"
+            "AMZN"
         ]
     },
     "sector_rs": {
-        "XLK": 1.04,
-        "XLC": 1.084,
-        "XLY": 0.98,
-        "XLP": 0.94,
-        "XLE": 0.99,
-        "XLF": 0.962,
-        "XLV": 0.957,
+        "XLK": 1.024,
+        "XLC": 1.063,
+        "XLY": 0.977,
+        "XLP": 0.978,
+        "XLE": 0.997,
+        "XLF": 0.977,
+        "XLV": 0.983,
         "XLI": 1.008,
-        "XLB": 0.945,
-        "XLRE": 1.004,
-        "XLU": 0.975
+        "XLB": 0.959,
+        "XLRE": 1.033,
+        "XLU": 0.999
     },
     "money_flow": {
         "to": [
