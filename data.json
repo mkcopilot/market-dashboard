@@ -1,29 +1,30 @@
 {
-    "last_updated": "2026-12-30 20:21:08",
+    "last_updated": "2026-12-31 20:38:04",
     "overall_score": 72,
     "fear_greed": "Greed",
-    "vix": 17.35,
-    "iv_rank": 14.48,
+    "vix": 17.83,
+    "iv_rank": 16.7,
     "signals": {
         "buys": [
             "None"
         ],
         "sells": [
-            "TSLA"
+            "TSLA",
+            "AMZN"
         ]
     },
     "sector_rs": {
-        "XLK": 1.022,
-        "XLC": 1.053,
-        "XLY": 0.982,
-        "XLP": 0.979,
-        "XLE": 1.015,
-        "XLF": 0.981,
-        "XLV": 0.991,
-        "XLI": 1.009,
-        "XLB": 0.958,
-        "XLRE": 1.027,
-        "XLU": 0.997
+        "XLK": 1.02,
+        "XLC": 1.055,
+        "XLY": 0.985,
+        "XLP": 0.983,
+        "XLE": 1.025,
+        "XLF": 0.979,
+        "XLV": 0.993,
+        "XLI": 1.004,
+        "XLB": 0.962,
+        "XLRE": 1.02,
+        "XLU": 0.995
     },
     "money_flow": {
         "to": [
