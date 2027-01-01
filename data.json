@@ -1,9 +1,9 @@
 {
-    "last_updated": "2026-12-31 20:38:04",
+    "last_updated": "2027-01-01 20:57:24",
     "overall_score": 72,
     "fear_greed": "Greed",
-    "vix": 17.83,
-    "iv_rank": 16.7,
+    "vix": 17.69,
+    "iv_rank": 16.05,
     "signals": {
         "buys": [
             "None"
@@ -14,17 +14,17 @@
         ]
     },
     "sector_rs": {
-        "XLK": 1.02,
-        "XLC": 1.055,
-        "XLY": 0.985,
-        "XLP": 0.983,
-        "XLE": 1.025,
-        "XLF": 0.979,
-        "XLV": 0.993,
-        "XLI": 1.004,
-        "XLB": 0.962,
-        "XLRE": 1.02,
-        "XLU": 0.995
+        "XLK": 1.004,
+        "XLC": 1.05,
+        "XLY": 0.982,
+        "XLP": 0.999,
+        "XLE": 1.019,
+        "XLF": 0.987,
+        "XLV": 1.016,
+        "XLI": 0.994,
+        "XLB": 0.972,
+        "XLRE": 1.032,
+        "XLU": 0.997
     },
     "money_flow": {
         "to": [
